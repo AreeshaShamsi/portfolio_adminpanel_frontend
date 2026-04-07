@@ -1,0 +1,71 @@
+@import url("https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  min-width: 320px;
+  background: #eef2ff;
+  color: #0f172a;
+  font-family: "Plus Jakarta Sans", ui-sans-serif, system-ui;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(15, 23, 42, 0.35) transparent;
+}
+
+*::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+*::-webkit-scrollbar-thumb {
+  background: rgba(15, 23, 42, 0.35);
+  border-radius: 999px;
+}
+
+.prose-preview h1,
+.prose-preview h2,
+.prose-preview h3 {
+  font-family: "Space Grotesk", ui-sans-serif, system-ui;
+}
+
+.prose-preview .prose {
+  color: #334155;
+}
+
+.prose-preview .prose p,
+.prose-preview .prose li,
+.prose-preview .prose blockquote {
+  line-height: 1.85;
+}
+
+.prose-preview .prose h1,
+.prose-preview .prose h2,
+.prose-preview .prose h3,
+.prose-preview .prose h4 {
+  color: #0f172a;
+}
+
+.prose-preview .prose blockquote {
+  border-left-color: #94a3b8;
+  color: #475569;
+}
+
+.prose-preview .prose code {
+  border-radius: 0.5rem;
+  background: #f8fafc;
+  padding: 0.15rem 0.4rem;
+  color: #0f172a;
+}
+
+.glass {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(16px);
+}
