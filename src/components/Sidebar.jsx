@@ -2,8 +2,13 @@ import { NavLink } from "react-router-dom";
 
 const navItems = [
   { label: "Dashboard", to: "/admin", accent: "bg-sky-500" },
-  { label: "Blogs", to: "/admin/blogs", accent: "bg-emerald-500" },
-  { label: "Create Blog", to: "/admin/create", accent: "bg-amber-500" }
+  { label: "Blogs", to: "/admin/blogs", accent: "bg-cyan-500" },
+  { label: "Create Blog", to: "/admin/create", accent: "bg-blue-500" },
+  { label: "Hero", to: "/admin/hero", accent: "bg-indigo-500" },
+  { label: "About", to: "/admin/about", accent: "bg-amber-500" },
+  { label: "Skills", to: "/admin/skills", accent: "bg-emerald-500" },
+  { label: "Contacts", to: "/admin/contacts", accent: "bg-rose-500" },
+  { label: "Projects", to: "/admin/projects", accent: "bg-green-500" }
 ];
 
 export default function Sidebar({ open, onClose }) {
@@ -23,7 +28,7 @@ export default function Sidebar({ open, onClose }) {
         <div className="border-b border-white/10 px-6 py-6">
           <div className="flex items-center justify-between">
             <div>
-              <p className="font-display text-lg font-semibold">Healzy Admin</p>
+              <p className="font-display text-lg font-semibold">Portfolio Admin</p>
               <p className="text-xs text-slate-400">Content operations suite</p>
             </div>
             <button
@@ -34,17 +39,7 @@ export default function Sidebar({ open, onClose }) {
               Close
             </button>
           </div>
-          <div className="mt-5 rounded-3xl border border-white/10 bg-white/5 p-4">
-            <p className="text-xs uppercase tracking-[0.2em] text-slate-500">
-              Workspace
-            </p>
-            <p className="mt-2 text-sm font-semibold text-white">
-              Blog publishing pipeline
-            </p>
-            <p className="mt-1 text-xs leading-5 text-slate-400">
-              Manage article content, metadata, and content hygiene from one place.
-            </p>
-          </div>
+         
         </div>
 
         <nav className="flex-1 px-4 py-6">
@@ -71,12 +66,7 @@ export default function Sidebar({ open, onClose }) {
         </nav>
 
         <div className="mt-auto px-6 pb-6 text-xs text-slate-400">
-          <div className="rounded-3xl border border-white/10 bg-white/5 px-4 py-4">
-            <p className="font-semibold text-white">Status</p>
-            <p className="mt-1 leading-5">
-              Ready for content updates and SEO maintenance.
-            </p>
-          </div>
+          
         </div>
       </aside>
     </>

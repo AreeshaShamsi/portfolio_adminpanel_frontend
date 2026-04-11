@@ -12,9 +12,7 @@ export default function Topbar({ onMenu, title, description }) {
             Menu
           </button>
           <div>
-            <p className="text-xs font-semibold uppercase tracking-[0.28em] text-slate-500">
-              Healzy CMS
-            </p>
+           
             <h1 className="mt-1 font-display text-xl font-semibold text-slate-950 md:text-2xl">
               {title}
             </h1>
@@ -22,11 +20,9 @@ export default function Topbar({ onMenu, title, description }) {
           </div>
         </div>
         <div className="hidden items-center gap-3 md:flex">
-          <div className="glass rounded-2xl border border-slate-200 px-4 py-2 text-xs text-slate-500">
-            Production-ready content desk
-          </div>
+         
           <div className="h-10 w-10 rounded-2xl bg-slate-950 text-center text-xs font-semibold leading-10 text-white">
-            HA
+            PA
           </div>
         </div>
       </div>

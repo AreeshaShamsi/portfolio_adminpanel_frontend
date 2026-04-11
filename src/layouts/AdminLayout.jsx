@@ -6,7 +6,7 @@ import Topbar from "../components/Topbar.jsx";
 const pageMeta = {
   "/admin": {
     title: "Dashboard",
-    description: "Track content health, publishing flow, and blog operations."
+    description: "Track homepage content, profile sections, and contact operations."
   },
   "/admin/blogs": {
     title: "Blog Library",
@@ -15,6 +15,22 @@ const pageMeta = {
   "/admin/create": {
     title: "Create Blog",
     description: "Draft and publish a new article with SEO controls."
+  },
+  "/admin/hero": {
+    title: "Hero Section",
+    description: "Manage homepage headline, CTA, and hero image."
+  },
+  "/admin/skills": {
+    title: "Skills",
+    description: "Create and maintain sortable skills with dynamic points."
+  },
+  "/admin/about": {
+    title: "About Section",
+    description: "Update company profile content, stats, and current focus."
+  },
+  "/admin/contacts": {
+    title: "Contacts",
+    description: "Manage inbound contacts and clean up records."
   }
 };
 
